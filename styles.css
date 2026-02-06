@@ -114,7 +114,7 @@ header .navigation li a {
 .teaser, .locations {
     display: flex;
     width: 800px;
-    border: 15px solid #fff;
+    border: 15px solid #8CCDEB;
     box-shadow: 0 5px 35px lightgray;
     margin-left: auto;
     margin-bottom: 4%;
